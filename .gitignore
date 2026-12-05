@@ -1,0 +1,17 @@
+# Veri dosyası depoya eklenmez (notebook UCI'den indirir)
+*.csv
+*.zip
+
+# Notebook'un ürettiği çıktılar
+figures/
+results/
+
+# Rapor dosyaları (Blackboard'a ayrıca teslim edilir)
+*.docx
+*.pdf
+
+# Python ve Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
