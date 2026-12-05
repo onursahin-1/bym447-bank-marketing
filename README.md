@@ -3,6 +3,10 @@
 BYM 447 – Makine Öğrenmesi dönem projesi (2026-2027 Güz), İstanbul Sağlık ve Teknoloji Üniversitesi.
 Hazırlayan: Onur Şahin
 
+## Rapor
+
+Projenin Türkçe raporu: [230609029_OnurSahin_BYM447.pdf](230609029_OnurSahin_BYM447.pdf)
+
 ## Problem
 
 Bir Portekiz bankasının telefon kampanyası kayıtlarını kullanarak, bir müşterinin aranması hâlinde
