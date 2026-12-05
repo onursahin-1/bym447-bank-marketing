@@ -6,10 +6,6 @@
 figures/
 results/
 
-# Rapor dosyaları (Blackboard'a ayrıca teslim edilir)
-*.docx
-*.pdf
-
 # Python ve Jupyter
 __pycache__/
 .ipynb_checkpoints/
